@@ -1,0 +1,93 @@
+<html>
+    <head>
+        <title>Simple Calculator</title>
+        <style>
+            body {
+                background-color: #02e9ed;
+            }
+            .button {
+                width: 50px;
+                height: 50px;
+                font-size: 20px;
+                margin: 5px;
+                color: rgb(246, 0, 0);
+            }
+            #calculator {
+                width: 320px;
+                margin: 520px auto;
+                position: relative;
+                top: 20px;
+                padding: 20px;
+                background-color: #fff;
+                border-radius: 10px;
+                box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+            }
+            #result  {
+                height: 120px;
+            }
+            #keyboard {
+               height: 400px;
+            }
+            #container {
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                height: 100vh;
+            }
+            .operator, .number, .empty {
+                width: 50px;
+                height: 50px;
+                font-size: 20px;
+                margin: 5px;
+                color: rgb(246, 0, 0);
+            }
+            .operator.active, .number.active {
+                font-size: 25px;            
+            }
+            .operator.focus, .number.focus, .empty.focus {
+                background-color: #02e9ed;
+                color: #fff;
+            }
+        </style>
+        </head>
+        <body>
+            <div id="container">
+                <div id="calculator">
+                    <div id="keyboard">
+                        <div id="result">
+                        <div id="history">
+                            <p id="history-value"></p>
+                        </div>
+                        <div id="output">
+                            <p id="output-value"></p>
+
+                        <button class="operator" id="clear">C</button>
+                        <button class="operator" id="backspace">CE</button>
+                        <button class="operator" id="%">%</button>
+                        <button class="operator" id="/">/</button>
+                        <button class=  "number" id="7">7</button>
+                        <button class=  "number" id="8">8</button>
+                        <button class=  "number" id="9">9</button>
+                        <button class="operator" id="*">*</button>
+                        <button class=  "number" id="4">4</button>
+                        <button class=  "number" id="5">5</button>
+                        <button class=  "number" id="6">6</button>
+                        <button class="operator" id="-">-</button>      
+                        <button class=  "number" id="1">1</button>
+                        <button class=  "number" id="2">2</button>
+                        <button class=  "number" id="3">3</button>
+                        <button class="operator" id="+">+</button>
+                        <button class=  "number" id="0">0</button>
+                        <button class="operator" id=".">.</button>
+                        <button class="operator" id="=">=</button>
+                        <script>
+                           
+                        </script>
+                    </div>
+                </div>
+            </div>
+         </div>
+         </div>
+         </div>
+    </body>
+</html>
